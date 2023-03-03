@@ -13,8 +13,7 @@ PCB configuratie
 
 voorbeelden van uiteindelijke PCB in KiCad
 
-![Screenshot from 2023-03-03 10-09-44](https://user-images.githubusercontent.com/36761959/222682257-6e05f3e7-93e8-4306-b172-6ca20dcf3d19.png)
-![Screenshot from 2023-03-03 10-10-22](https://user-images.githubusercontent.com/36761959/222682269-74a49f16-66c8-4a34-af52-49dc2faf6ed5.png)
+![Screenshot from 2023-03-03 10-09-44](https://user-images.githubusercontent.com/36761959/222682257-6e05f3e7-93e8-4306-b172-6ca20dcf3d19.png) ![Screenshot from 2023-03-03 10-10-22](https://user-images.githubusercontent.com/36761959/222682269-74a49f16-66c8-4a34-af52-49dc2faf6ed5.png)
 
 uiteindelijke PCB leeg en met componenten
 
